@@ -27,4 +27,4 @@ A web-based Hospital Management System developed using Java Full Stack technolog
 
 ## 👨‍💻 Author
 
-Varadha Rajan
+Gowtham Vydala
